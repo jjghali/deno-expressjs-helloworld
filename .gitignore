@@ -1,0 +1,17 @@
+# Deno cache and artifacts
+/deno_dir/
+**/*.tsbuildinfo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Dependency lock file (optional, if you don't want to track it)
+deno.lock
+
+# OS generated files
+.DS_Store
+Thumbs.db
